@@ -90,6 +90,15 @@
 	<launchable type="desktop-id">com.warlordsoftwares.wallpaper-app-4kwall.desktop</launchable>
 	<content_rating type="oars-1.1" />
 	<releases>
+		<release version="2026.11.3" date="2026-11-03">
+			<description>
+				<p>Fixed crashes when closing a window, when leaving a page while wallpapers or downloads are still loading, and when quitting during a download</p>
+				<p>Thumbnails no longer fail to load when the same image is asked for twice at once</p>
+				<p>Favorites no longer fail with “database is locked” while the auto changer runs</p>
+				<p>A clear message when server has trouble, instead of a technical error</p>
+				<p>On Flatpak, the auto changer now stops once 4kWall is uninstalled</p>
+			</description>
+		</release>
 		<release version="2026.10.19" date="2026-10-19">
 			<description>
 				<p>Auto rotation: bug fixes</p>
