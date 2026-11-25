@@ -1,6 +1,6 @@
-# 4KWALL — Wallpaper Manager & Auto Wallpaper Changer for Linux and Windows
+# 4KWALL: wallpaper manager and auto wallpaper changer for Linux and Windows
 
-**4KWALL is a desktop wallpaper app for Linux and Windows.** Browse and search millions of HD, 4K and 8K wallpapers, set them with one click, rotate them automatically on a timer, and run a different wallpaper on every monitor — all from a native app instead of a browser full of download traps.
+4KWALL is a desktop wallpaper app for Linux and Windows. You can browse and search millions of HD, 4K and 8K wallpapers, set one with a click, rotate them on a timer, and give every monitor its own wallpaper, all from a native app instead of a browser full of download traps.
 
 <p align="center">
   <img src="share/screenshots/4kwall_banner.png" alt="4KWALL wallpaper manager and auto wallpaper changer for Linux and Windows — HD, 4K and 8K wallpapers" width="100%">
@@ -20,24 +20,19 @@
   <img src="https://img.shields.io/badge/Resolution-up%20to%208K-red?style=flat-square" alt="Supports HD, 4K and 8K wallpapers">
 </p>
 
-
----
-
 ## Contents
 
-- [Download and install](#-download-and-install)
-- [Features](#-features)
-- [What you can do](#-what-you-can-do)
-- [Screenshots](#-screenshots)
-- [Desktop environment support](#-desktop-environment-support)
-- [System requirements](#-system-requirements)
-- [FAQ](#-faq)
-- [How 4KWALL compares](#-how-4kwall-compares-to-other-wallpaper-apps)
-- [More apps](#-more-apps-by-warlord-softwares)
+- [Download and install](#download-and-install)
+- [Features](#features)
+- [What you can do](#what-you-can-do)
+- [Screenshots](#screenshots)
+- [Desktop environment support](#desktop-environment-support)
+- [System requirements](#system-requirements)
+- [FAQ](#faq)
+- [How 4KWALL compares](#how-4kwall-compares-to-other-wallpaper-apps)
+- [More apps](#more-apps-by-warlord-softwares)
 
----
-
-## 📥 Download and install
+## Download and install
 
 <p align="center">
   <a href="https://snapcraft.io/4kwall"><img src="https://snapcraft.io/static/images/badges/en/snap-store-black.svg" height="56" alt="Install the 4KWALL wallpaper app from the Snap Store"></a>&nbsp;
@@ -57,7 +52,7 @@ sudo snap install 4kwall
 flatpak install flathub com.warlordsoftwares.wallpaper-app-4kwall
 ```
 
-### Install on Linux (AppImage — works on any distro)
+### Install on Linux (AppImage, any distro)
 
 Download the latest `.AppImage` from the [releases page](https://gitlab.com/warlordsoftwares/4kwall/-/releases), then:
 
@@ -72,42 +67,36 @@ chmod +x 4kWall-x86_64.AppImage
 winget install WarlordSoftwares.4kwall
 ```
 
-Or get it from the **[Microsoft Store](https://apps.microsoft.com/detail/9N305D02HC8C)**, or download **[4kWall.exe](https://gitlab.com/warlordsoftwares/4kwall/-/releases)** from the [latest release](https://gitlab.com/warlordsoftwares/4kwall/-/releases).
+You can also get it from the [Microsoft Store](https://apps.microsoft.com/detail/9N305D02HC8C), or download [4kWall.exe](https://gitlab.com/warlordsoftwares/4kwall/-/releases) from the [latest release](https://gitlab.com/warlordsoftwares/4kwall/-/releases).
 
----
+## Features
 
-## 🌟 Features
+- Browse and search a library of millions of HD, 4K and 8K wallpapers without leaving the app.
+- Downloads are the original files, not resized thumbnails.
+- Set any image as your wallpaper in one click.
+- Rotate wallpapers on a timer (every hour, every day, or your own interval). Rotation starts on its own when you log in.
+- Give each display in a multi-monitor setup its own wallpaper.
+- Filter by keyword, category, resolution, aspect ratio and dominant colour.
+- Save wallpapers into your own collections.
+- Find wallpapers for 21:9 and 32:9 ultrawide, 1440p, 4K and 8K displays.
+- Change the wallpaper from the system tray.
+- Dark interface by default, with a light theme too.
+- No ads, no trackers.
 
-- **Millions of wallpapers, searchable** — browse a huge curated library of HD, 4K and 8K images without leaving the app.
-- **Full-resolution downloads** — get the original file, not a resized thumbnail.
-- **One-click set as wallpaper** — apply any image to your desktop instantly.
-- **Auto wallpaper changer** — rotate wallpapers on a timer (every hour, every day, or your own interval), starting automatically at login.
-- **Different wallpaper per monitor** — give each display in a multi-monitor setup its own image.
-- **Smart search and colour filters** — filter by keyword, category, resolution, aspect ratio and dominant colour.
-- **Favourite collections** — save and organise wallpapers into your own collections.
-- **Ultrawide and high-DPI ready** — built for 21:9, 32:9, 1440p, 4K and 8K displays.
-- **System tray integration** — change wallpapers without breaking your workflow.
-- **Modern dark interface** — clean and distraction-free, with a light theme too.
-- **No ads, no trackers.**
-
----
-
-## 🎯 What you can do
+## What you can do
 
 | Task | How 4KWALL handles it |
 |---|---|
-| **Find a 4K wallpaper** | Filter the library by resolution and aspect ratio |
-| **Change wallpaper automatically** | Set a rotation interval and a source collection |
-| **Set a different wallpaper per monitor** | Assign images per display in a multi-monitor setup |
-| **Find wallpapers by colour** | Filter by dominant colour to match your theme |
-| **Build a wallpaper collection** | Favourite images and group them into collections |
-| **Get an ultrawide wallpaper** | Filter by 21:9 or 32:9 aspect ratio |
-| **Match your desktop theme** | Search by category — nature, minimal, abstract, anime, gaming, space, cars |
-| **Download wallpapers in bulk** | Queue a collection and save it locally |
+| Find a 4K wallpaper | Filter the library by resolution and aspect ratio |
+| Change wallpaper automatically | Set a rotation interval and a source collection |
+| Set a different wallpaper per monitor | Assign an image to each display in a multi-monitor setup |
+| Find wallpapers by colour | Filter by dominant colour to match your theme |
+| Build a wallpaper collection | Favourite images and group them into collections |
+| Get an ultrawide wallpaper | Filter by 21:9 or 32:9 aspect ratio |
+| Match your desktop theme | Search by category: nature, minimal, abstract, anime, gaming, space, cars |
+| Download wallpapers in bulk | Queue a collection and save it locally |
 
----
-
-## 📸 Screenshots
+## Screenshots
 
 | Explore | Favourites |
 |---|---|
@@ -117,31 +106,25 @@ Or get it from the **[Microsoft Store](https://apps.microsoft.com/detail/9N305D0
 |---|---|
 | ![4KWALL auto wallpaper changer settings with rotation interval](share/screenshots/wallpaper-auto-rotation.png) | ![4KWALL application settings and multi-monitor preferences](share/screenshots/settings-4kwall.png) |
 
----
+## Desktop environment support
 
-## 🖥️ Desktop environment support
+4KWALL sets wallpapers on GNOME, KDE Plasma, XFCE, Cinnamon, MATE, Budgie and LXQt, and on Windows 10 and 11.
 
-4KWALL sets wallpapers on the major Linux desktops — **GNOME**, **KDE Plasma**, **XFCE**, **Cinnamon**, **MATE**, **Budgie** and **LXQt** — as well as **Windows 10 and 11**.
-
----
-
-## 💻 System requirements
+## System requirements
 
 | | Minimum |
 |---|---|
-| **Linux** | Ubuntu 20.04+, Debian 11+, Fedora 36+, Arch, or any distro that runs Flatpak / Snap / AppImage |
-| **Windows** | Windows 10 or Windows 11, 64-bit |
-| **Architecture** | x86_64 |
-| **RAM** | 4 GB |
-| **Network** | Required for browsing and downloading wallpapers |
+| Linux | Ubuntu 20.04+, Debian 11+, Fedora 36+, Arch, or any distro that runs Flatpak / Snap / AppImage |
+| Windows | Windows 10 or Windows 11, 64-bit |
+| Architecture | x86_64 |
+| RAM | 4 GB |
+| Network | Required for browsing and downloading wallpapers |
 
----
-
-## ❓ FAQ
+## FAQ
 
 ### Is 4KWALL free?
 
-4KWALL is free to download and use. A one-time Pro upgrade unlocks the full feature set — there is no subscription. See [plans and pricing](https://warlordsoftwares.com/apps/plans-and-pricing/).
+4KWALL is free to download and use. A one-time Pro upgrade unlocks every feature. There is no subscription. See [plans and pricing](https://warlordsoftwares.com/apps/plans-and-pricing/).
 
 ### Does 4KWALL work on GNOME and KDE Plasma?
 
@@ -149,11 +132,11 @@ Yes. It sets wallpapers on GNOME, KDE Plasma, XFCE, Cinnamon, MATE, Budgie and L
 
 ### Can it change my wallpaper automatically?
 
-Yes. Pick a collection and an interval and 4KWALL rotates your wallpaper on schedule, resuming automatically after you log in.
+Yes. Pick a collection and an interval and 4KWALL rotates your wallpaper on that schedule. It picks up again after you log in.
 
 ### Does it support multiple monitors?
 
-Yes — you can set a different wallpaper on each connected display, including mixed-resolution and ultrawide setups.
+Yes. You can set a different wallpaper on each connected display, including setups that mix resolutions or use ultrawide screens.
 
 ### Are the wallpapers full resolution?
 
@@ -165,41 +148,32 @@ Yes. Filter by 21:9 or 32:9 aspect ratio to find wallpapers that fit without str
 
 ### Is 4KWALL a Wallpaper Engine alternative?
 
-Partly. Wallpaper Engine specialises in animated and interactive wallpapers; 4KWALL focuses on high-resolution still wallpapers with search, collections, auto-rotation and multi-monitor support — and it runs natively on Linux.
+Partly. Wallpaper Engine does animated and interactive wallpapers. 4KWALL does high-resolution still wallpapers with search, collections, auto-rotation and multi-monitor support, and it runs natively on Linux.
 
 ### Is 4KWALL open source?
 
-No. 4KWALL is a proprietary desktop application. This repository hosts the releases, packaging metadata, issue tracker and documentation rather than the application source.
+No. 4KWALL is a proprietary desktop application. This repository holds the releases, packaging metadata, issue tracker and documentation. The application source is not here.
 
----
+## How 4KWALL compares to other wallpaper apps
 
-## ⚖️ How 4KWALL compares to other wallpaper apps
+- Wallpaper sites in a browser (Wallhaven, Unsplash, Pexels) have good libraries, but you download, save and set each image by hand. 4KWALL does all three in one click and adds rotation.
+- Variety (Linux) is free and scriptable, but dated and awkward to browse. 4KWALL has a searchable gallery with colour filters and per-monitor control.
+- Bing Wallpaper and Windows Spotlight give you one image a day and no choice. 4KWALL lets you pick the source and the schedule.
+- Wallpaper Engine leads for animated wallpapers, but it is Windows-only and tied to Steam. 4KWALL covers still images and also runs on Linux.
 
-- **Wallpaper sites in a browser** (Wallhaven, Unsplash, Pexels) — great libraries, but you are stuck downloading, saving and setting each image by hand. 4KWALL does all three in one click and adds rotation.
-- **Variety (Linux)** — free and scriptable, but dated and awkward to browse. 4KWALL gives you a modern searchable gallery with colour filters and per-monitor control.
-- **Bing Wallpaper / Windows Spotlight** — one image a day, no choice. 4KWALL lets you pick the source and the schedule.
-- **Wallpaper Engine** — the leader for animated wallpapers, Windows-only and Steam-bound. 4KWALL is the still-image counterpart that also runs on Linux.
-
----
-
-## 🧩 More apps by Warlord Softwares
+## More apps by Warlord Softwares
 
 Other apps by Warlord Softwares are listed on [warlordsoftwares.com](https://warlordsoftwares.com/).
 
----
+## Links
 
-## 🔗 Links
+- Website: [warlordsoftwares.com](https://warlordsoftwares.com/trending-apps/4kwall-modern-wallpaper-app-with-auto-wallpaper-changer/)
+- Flathub: [com.warlordsoftwares.wallpaper-app-4kwall](https://flathub.org/apps/details/com.warlordsoftwares.wallpaper-app-4kwall)
+- Snap Store: [snapcraft.io/4kwall](https://snapcraft.io/4kwall)
+- Microsoft Store: [apps.microsoft.com/detail/9N305D02HC8C](https://apps.microsoft.com/detail/9N305D02HC8C)
+- Issues: [gitlab.com/warlordsoftwares/4kwall/-/issues](https://gitlab.com/warlordsoftwares/4kwall/-/issues)
+- Privacy policy: [privacy.html](https://warlordsoftwares.com/privacy-policy/)
 
-- 🌐 **Website:** [warlordsoftwares.com](https://warlordsoftwares.com/trending-apps/4kwall-modern-wallpaper-app-with-auto-wallpaper-changer/)
-- 📦 **Flathub:** [com.warlordsoftwares.wallpaper-app-4kwall](https://flathub.org/apps/details/com.warlordsoftwares.wallpaper-app-4kwall)
-- 📦 **Snap Store:** [snapcraft.io/4kwall](https://snapcraft.io/4kwall)
-- 🪟 **Microsoft Store:** [apps.microsoft.com/detail/9N305D02HC8C](https://apps.microsoft.com/detail/9N305D02HC8C)
-- 🐞 **Issues:** [gitlab.com/warlordsoftwares/4kwall/-/issues](https://gitlab.com/warlordsoftwares/4kwall/-/issues)
-- 🔒 **Privacy policy:** [privacy.html](https://warlordsoftwares.com/privacy-policy/)
-
----
-
-## 📄 License
+## License
 
 4KWALL is proprietary software. © 2024–2026 Rishabh Bhardwaj / Warlord Softwares. See [LICENSE](LICENSE).
-
