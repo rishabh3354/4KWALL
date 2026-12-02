@@ -85,11 +85,24 @@
 	<url type="vcs-browser">https://github.com/rishabh3354/4KWALL</url>
 	<url type="bugtracker">https://github.com/rishabh3354/4KWALL/issues</url>
 	<url type="contact">https://warlordsoftwares.com/contact-us/</url>
-	<url type="donation">https://www.paypal.me/rishabh3354/10</url>
+	<url type="donation">https://www.paypal.com/paypalme/rishabh3354/5</url>
 	<update_contact>contact@warlordsoftwares.com</update_contact>
 	<launchable type="desktop-id">com.warlordsoftwares.wallpaper-app-4kwall.desktop</launchable>
 	<content_rating type="oars-1.1" />
 	<releases>
+		<release version="2026.12.2" date="2026-12-02">
+			<description>
+				<p>Scrolling no longer changes settings: the mouse wheel over a drop-down, number box, slider or tab bar scrolls the page instead</p>
+				<p>A clear message when server blocks your network, for example on some VPNs</p>
+				<p>Thumbnails wait out server’s rate limit instead of failing when a page loads many images at once</p>
+				<p>Fewer crashes when quitting</p>
+				<p>Setting the wallpaper works in the AppImage on newer distributions such as Fedora, and on Snap when the desktop content snap isn’t installed</p>
+				<p>Favorites keep working when their database file or folder is removed while 4kWall runs</p>
+				<p>Downloads and thumbnails use the default folder when the chosen one is no longer writable</p>
+				<p>Saving a wallpaper on Windows no longer fails when OneDrive or an antivirus briefly holds the file</p>
+				<p>Opening or applying a downloaded wallpaper from its own file works again</p>
+			</description>
+		</release>
 		<release version="2026.11.3" date="2026-11-03">
 			<description>
 				<p>Fixed crashes when closing a window, when leaving a page while wallpapers or downloads are still loading, and when quitting during a download</p>
